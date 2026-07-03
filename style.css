@@ -1,0 +1,23 @@
+
+main {
+  background-color: rgb(166, 234, 243);
+  width: 200px;
+  padding: 10px 10px;
+  margin: 0 auto;
+  border-radius: 5px;
+}
+
+section {
+  text-align: center;
+}
+
+a {
+  text-decoration: none;
+  list-style: none;
+}
+
+img {
+  height: 160px;
+  width: 160px;
+  border-radius: 50%;
+}
